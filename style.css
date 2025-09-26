@@ -1,0 +1,50 @@
+header{
+    display: flex;
+    box-sizing: border-box;
+    width: 100%;
+    background-color: #f0f0f0;
+    justify-content: space-between;
+    position: fixed;
+    padding: 10px 200px;
+    z-index: 999;
+}
+.logo{
+    text-decoration: none;
+    font-size: 1.8em;
+    font-weight: 700;
+    color: rgb(59, 59, 235);
+    text-transform: uppercase;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.nav{
+    text-decoration: none;
+    font-size: 1.2em;
+    font-weight: 500;
+    color: rgb(59, 59, 235);
+    margin-left: 30px;
+}
+nav a:hover{
+   color: rgb(194, 59, 235)
+}
+.main{
+ 
+    height: 100vh;
+    align-items: center;
+    padding: 100px 200px;
+}
+.project{
+    background-color: pink;
+}
+.content{
+    margin-top: 30px;
+     
+}
+
+.project_card{
+    background-color: pink;
+}
+.img-fluid{
+    max-width: 100%;
+    height: auto;
+
+}
